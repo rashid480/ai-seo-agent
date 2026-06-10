@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI SEO Agent — Optimize Any Website</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',sans-serif;background:#060810;color:#e2e8f0;min-height:100vh}
+  .hero{text-align:center;padding:80px 24px 60px}
+  .badge{display:inline-block;padding:6px 16px;border-radius:999px;background:rgba(79,255,176,0.1);border:1px solid rgba(79,255,176,0.3);color:#4fffb0;font-size:12px;margin-bottom:24px}
+  h1{font-size:clamp(32px,6vw,64px);font-weight:800;line-height:1.1;margin-bottom:16px}
+  h1 span{background:linear-gradient(135deg,#4fffb0,#4d9fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .sub{font-size:18px;color:#6b7280;max-width:500px;margin:0 auto 40px}
+  .cards{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;max-width:900px;margin:0 auto 60px;padding:0 24px}
+  .card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:24px;flex:1;min-width:220px;max-width:260px;text-align:left}
+  .card-icon{font-size:28px;margin-bottom:12px}
+  .card h3{font-size:16px;font-weight:700;margin-bottom:8px}
+  .card p{font-size:13px;color:#6b7280;line-height:1.6}
+  .cta{text-align:center;padding:60px 24px;background:rgba(255,255,255,0.02);border-top:1px solid rgba(255,255,255,0.06)}
+  .btn{display:inline-block;padding:16px 36px;background:linear-gradient(135deg,#4fffb0,#4d9fff);border-radius:12px;color:#060810;font-weight:800;font-size:16px;text-decoration:none;transition:.3s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(79,255,176,0.3)}
+  .pricing{max-width:900px;margin:0 auto;padding:60px 24px}
+  .pricing h2{text-align:center;font-size:36px;font-weight:800;margin-bottom:40px}
+  .plans{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+  .plan{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:28px;flex:1;min-width:200px;max-width:220px}
+  .plan.featured{border-color:rgba(79,255,176,0.4);background:rgba(79,255,176,0.05)}
+  .plan-name{font-size:12px;color:#6b7280;margin-bottom:8px;text-transform:uppercase;letter-spacing:1px}
+  .plan-price{font-size:40px;font-weight:800;margin-bottom:4px}
+  .plan-price span{font-size:14px;font-weight:400;color:#6b7280}
+  .plan ul{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:8px}
+  .plan ul li{font-size:13px;color:#9ca3af}
+  .plan ul li::before{content:'✓ ';color:#4fffb0;font-weight:700}
+  footer{text-align:center;padding:40px 24px;color:#374151;font-size:13px}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="badge">🤖 Powered by Claude AI</div>
+  <h1>Your Website SEO,<br><span>Fixed Automatically</span></h1>
+  <p class="sub">Paste any URL. Get a full AI-powered SEO report with auto-fix suggestions in 30 seconds.</p>
+  <a href="#pricing" class="btn">🚀 Get Started Free</a>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <div class="card-icon">🔍</div>
+    <h3>Deep Analysis</h3>
+    <p>AI scrapes your website and finds every SEO issue — critical to low priority.</p>
+  </div>
+  <div class="card">
+    <div class="card-icon">✍️</div>
+    <h3>Auto Rewrite</h3>
+    <p>Get optimized H1, meta title, description and body content — ready to copy.</p>
+  </div>
+  <div class="card">
+    <div class="card-icon">🤖</div>
+    <h3>AI Overview Ready</h3>
+    <p>Content optimized for Google AI, ChatGPT, Claude and Perplexity answers.</p>
+  </div>
+  <div class="card">
+    <div class="card-icon">⚙️</div>
+    <h3>Schema + Technical</h3>
+    <p>JSON-LD schema, meta tags, URL slugs — all generated automatically.</p>
+  </div>
+  <div class="card">
+    <div class="card-icon">🔌</div>
+    <h3>WordPress Ready</h3>
+    <p>Get exact code to paste in WordPress, Yoast SEO and functions.php.</p>
+  </div>
+  <div class="card">
+    <div class="card-icon">📤</div>
+    <h3>Export Report</h3>
+    <p>Download PDF, copy full report or email directly to your client.</p>
+  </div>
+</div>
+
+<div class="pricing" id="pricing">
+  <h2>Simple Pricing</h2>
+  <div class="plans">
+    <div class="plan">
+      <div class="plan-name">Starter</div>
+      <div class="plan-price">$0 <span>/mo</span></div>
+      <ul>
+        <li>5 audits/month</li>
+        <li>Basic SEO score</li>
+        <li>Content suggestions</li>
+      </ul>
+    </div>
+    <div class="plan featured">
+      <div class="plan-name">⭐ Pro</div>
+      <div class="plan-price">$29 <span>/mo</span></div>
+      <ul>
+        <li>50 audits/month</li>
+        <li>WordPress auto-fix</li>
+        <li>PDF reports</li>
+        <li>Email to client</li>
+      </ul>
+    </div>
+    <div class="plan">
+      <div class="plan-name">Agency</div>
+      <div class="plan-price">$99 <span>/mo</span></div>
+      <ul>
+        <li>Unlimited audits</li>
+        <li>10 client sites</li>
+        <li>White-label reports</li>
+        <li>Team access</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="cta">
+  <h2 style="font-size:32px;font-weight:800;margin-bottom:12px">Ready to Rank Higher?</h2>
+  <p style="color:#6b7280;margin-bottom:28px">Join 500+ websites already optimized with AI SEO Agent</p>
+  <a href="#" class="btn">⚡ Start Free Today</a>
+</div>
+
+<footer>
+  © 2025 AI SEO Agent · Built with Claude AI · All rights reserved
+</footer>
+
+</body>
+</html>
